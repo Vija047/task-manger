@@ -9,6 +9,12 @@ if (process.env.DATABASE_URL) {
   sequelize = new Sequelize(process.env.DATABASE_URL, {
     dialect: process.env.DATABASE_URL.startsWith('postgres') ? 'postgres' : 'mysql',
     logging: false, // Set to console.log in development if needed
+    dialectOptions: (process.env.DATABASE_URL.startsWith('postgres') && process.env.NODE_ENV === 'production') ? {
+      ssl: {
+        require: true,
+        rejectUnauthorized: false
+      }
+    } : {},
     pool: {
       max: 5,
       min: 0,
