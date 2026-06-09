@@ -2,6 +2,8 @@
 
 A premium, secure, and highly scalable REST API backend coupled with a modern Web3-inspired React dashboard. Designed and developed as a Backend Developer (Intern) project assignment for Primetrade.ai.
 
+🔗 **Live Demo (Frontend)**: [https://task-manger-pearl-seven.vercel.app/](https://task-manger-pearl-seven.vercel.app/)
+
 ---
 
 ## 🚀 Key Features
